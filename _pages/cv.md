@@ -7,22 +7,28 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+<nav class="archive-jumps" aria-label="CV sections">
+  <a href="#education">Education</a>
+  <a href="#research-experience">Experience</a>
+  <a href="#publications-and-talks">Presentations</a>
+  <a href="#research-software">Software</a>
+  <a href="#leadership">Leadership</a>
+  <a href="#academic-service">Service</a>
+  <a href="#awards">Awards</a>
+</nav>
 
-# Krithika Iyer
+<div class="compact-archive cv-list" markdown="1">
 
-<strong id="contact">Contact</strong> {{ site.author.email | escape }}<br>
-**Google Scholar:** [link](https://scholar.google.com/citations?user=MN0NWL0AAAAJ&hl=en)<br>
-**GitHub:** [link](https://github.com/iyerkrithika21)
+<p id="contact"><strong>Krithika Iyer</strong> · {{ site.author.email | escape }} · <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a> · <a href="https://github.com/iyerkrithika21">GitHub</a></p>
 
 ## Research Interests
 
-Statistical Shape Modeling; Probabilistic Modeling; Deep Learning; Medical Image Analysis; Computer Vision
+Pediatric neuroimaging · Computational anatomy · Statistical shape modeling · Uncertainty quantification · Image registration · Medical image synthesis
 
 ## Education
 
 - **Ph.D. Computing (Image Analysis), Univ. of Utah (2025)**  
-  Dissertation: Unsupervised Machine Learning Frameworks for Statistical Shape Modeling from Surfaces and Images  
+  [Unsupervised Machine Learning Frameworks for Statistical Shape Modeling from Surfaces and Images]({{ '/publication/2025-dissertation' | relative_url }}) · [PDF]({{ '/files/research/iyer-dissertation.pdf' | relative_url }}) · [Defense slides]({{ '/files/research/iyer-defense.pdf' | relative_url }})<br>
   Advisor: Dr. Shireen Elhabian  
 - **B.E. Electronics and Telecommunication, Maharashtra Institute of Technology, Univ. of Pune (2015)**
 
@@ -30,40 +36,47 @@ Statistical Shape Modeling; Probabilistic Modeling; Deep Learning; Medical Image
 
 - **Postdoctoral Research Fellow, Children’s National Hospital, DC (Mar 2025–Present)**  
   - Pediatric Accelerated Intelligence (PAI) Lab, Sheikh Zayed Institute for Pediatric Surgical Innovation. Advisor: Dr. Marius George Linguraru.
-  - Developing deep learning methods for super-resolution for pediatric ultra-low-field MRI in LMICs with the UNITY consortium, advancing accessible medical imaging.
+  - Co-authored research on ultra-low-field MRI enhancement with the UNITY team. I study how infant brain volumes relate to cognitive development.
 - **Graduate Research Assistant, Scientific Computing and Imaging Institute, Univ. of Utah (2020–2025)**  
-  - Probabilistic and deep learning for medical imaging; unsupervised anatomical shape modeling; ShapeWorks development; mentorship and interdisciplinary collaborations.
-- **Graduate Research Assistant, Materials Science, Univ. of Utah/Idaho National Labs (2019–2020)**  
-  - Molecular dynamics and ML for alloy property analysis.
+  - Developed unsupervised methods for modeling shared anatomical boundaries, estimating correspondences and uncertainty from meshes and sparse images, and analyzing deformations across populations. Contributed to ShapeWorks and mentored graduate researchers.
+- **Graduate Research Assistant, Materials Science, University of Utah and Idaho National Laboratory (2019–2020)**
+  - Initiated development of a dataset for atomistic simulations of multi-component alloys under Dr. Tolga Tasdizen. Combined molecular dynamics and machine learning to study elastic modulus.
 
 ## Research Projects
 
 **[Portable MRI for infant brain development](https://innovationdistrict.childrensnational.org/portable-mri-tools-track-infant-brain-growth-worldwide/) · Children’s National Hospital, 2026**
 
-I participate in a team led by Dr. Marius George Linguraru that builds on the UNITY project to measure infant brain growth from portable MRI scans. The work receives funding through King’s College London as part of a larger $3.8 million Gates Foundation grant.
+<details>
+<summary>Project details</summary>
+<p>I participate in a team led by Dr. Marius George Linguraru that builds on the UNITY project to measure infant brain growth from portable MRI scans. The work receives funding through King’s College London as part of a larger $3.8 million Gates Foundation grant.</p>
+</details>
 
 ## Publications and Talks
 
-See my [publications]({{ "/publications/" | relative_url }}) for papers and preprints, and [talks]({{ "/talks/" | relative_url }}) for presentations.
+[Publications and preprints]({{ '/publications/' | relative_url }}) · [All talks and slides]({{ '/talks/' | relative_url }})
 
 ### Selected Presentations
 
-- **Invited keynote, ShapeMI at MICCAI 2026** — [Learning Anatomical Variation Across Surfaces, Images, and Deformations]({{ "/talks/2026-09-27-shapemi-keynote" | relative_url }}), Strasbourg, France, September 27, 2026.
-- **Invited talk, Virginia Tech–Children’s National AI for Pediatric Health Symposium** — AI-enhanced portable pediatric MRI, jointly with Austin Tapp, Alexandria, Virginia, May 28, 2026. [Details]({{ "/talks/2026-05-28-vt-cnh-pediatric-ai" | relative_url }}).
-- **Oral presentation, ISMRM 2026** — AI-enhanced ultra-low-field MRI for neonatal neuroimaging, Cape Town, South Africa, May 11, 2026.
-- **Oral presentation, ISBI 2026** — MRI-to-CT synthesis with cranial suture segmentation, London, United Kingdom, April 10, 2026.
-- **Workshop talk, BraTS 2025 at MICCAI** — Post-Processing Methods for Improving Accuracy in MRI Inpainting, Daejeon, South Korea, September 23, 2025. [Details]({{ "/talks/2025-09-23-brats-inpainting" | relative_url }}).
-- **Oral presentation, MIUA 2024** — SCorP, Manchester, United Kingdom, July 24, 2024. Best Paper Award in Medical Images and Computational Models. [Details]({{ "/talks/2024-07-24-miua-scorp" | relative_url }}).
+- **Invited keynote · ShapeMI at MICCAI** — [Learning Anatomical Variation Across Surfaces, Images, and Deformations]({{ '/talks/2026-09-27-shapemi-keynote' | relative_url }}), Strasbourg, France, Sep 27, 2026.
+- **Invited talk · Virginia Tech–Children’s National AI for Pediatric Health Symposium** — [AI-enhanced portable pediatric MRI]({{ '/talks/2026-05-28-vt-cnh-pediatric-ai' | relative_url }}) with Austin Tapp, Alexandria, VA, May 28, 2026.
+- **Oral · ISMRM** — [AI-enhanced ultra-low-field MRI for neonatal neuroimaging]({{ '/talks/2026-05-11-ismrm-neonatal-mri' | relative_url }}), Cape Town, South Africa, May 11, 2026.
+- **Oral · ISBI** — [MRI-to-CT synthesis and cranial suture segmentation]({{ '/talks/2026-04-10-isbi-mri-to-ct' | relative_url }}), London, UK, Apr 10, 2026.
+- **Workshop talk · BraTS at MICCAI** — [Post-processing for MRI inpainting]({{ '/talks/2025-09-23-brats-inpainting' | relative_url }}), Daejeon, South Korea, Sep 23, 2025.
+- **Oral · MIUA** — [SCorP]({{ '/talks/2024-07-24-miua-scorp' | relative_url }}), Manchester, UK, Jul 24, 2024. Best Paper in Medical Images and Computational Models.
 
-### Poster Presentations
+<details id="poster-presentations">
+  <summary>Poster Presentations ({{ site.data.posters | size }})</summary>
+  {% include poster-list.html %}
+</details>
 
-{% include poster-list.html %}
+<h2 id="research-software">Research Software</h2>
 
-## Research Software
-
-- **[Mesh2SSM++](https://github.com/iyerkrithika21/Mesh2SSMJournal):** Public implementation of probabilistic, unsupervised statistical shape modeling from anatomical surface meshes.
-- **[LEDA and MORPH-LER](https://github.com/iyerkrithika21/MORPH_LER):** Research code for statistical analysis of anatomical deformations and population-aware image registration.
-- **[ShapeWorks](https://sciinstitute.github.io/ShapeWorks/latest/about/team.html):** Contributed to the open-source platform for statistical shape modeling and analysis during my doctoral research.
+- [Mesh2SSM](https://github.com/MedVIC-Lab/mesh2SSM_2023) — Learns correspondences directly from anatomical surface meshes.
+- [SCorP](https://github.com/MedVIC-Lab/SCorP_MIUA2024) — Predicts corresponding points from unsegmented medical images.
+- [SPI-CorrNet](https://github.com/MedVIC-Lab/SPI-CorrNet-MLMI2024) — Estimates 3D correspondences and uncertainty from sparse image slices.
+- [Mesh2SSM++](https://github.com/iyerkrithika21/Mesh2SSMJournal) — Public implementation of probabilistic, unsupervised statistical shape modeling from anatomical surface meshes.
+- [LEDA and MORPH-LER](https://github.com/iyerkrithika21/MORPH_LER) — Research code for statistical analysis of anatomical deformations and population-aware image registration.
+- [ShapeWorks](https://sciinstitute.github.io/ShapeWorks/latest/about/team.html) — Contributed to the open-source platform for statistical shape modeling and analysis during my doctoral research.
 
 ## Leadership
 
@@ -75,7 +88,6 @@ See my [publications]({{ "/publications/" | relative_url }}) for papers and prep
 ### Area Chair and Senior Program Committee
 
 - **Area Chair** — MIDL 2027, Clinical Translation and Validation
-
 - **Senior Program Committee Member:** AAAI 2027 AI Alignment Track.
 
 ### Conference and Workshop Service
@@ -89,11 +101,7 @@ See my [publications]({{ "/publications/" | relative_url }}) for papers and prep
 
 ### Conference Reviewing
 
-- MICCAI (2023–2026)
-- ISBI (2026)
-- IPMI (2025, 2027)
-- MIDL (2025–2026)
-- MIUA (2024)
+MICCAI (2023–2026) · ISBI (2026) · IPMI (2025, 2027) · MIDL (2025–2026) · MIUA (2024)
 
 ### Journal Reviewing
 
@@ -112,3 +120,5 @@ See my [publications]({{ "/publications/" | relative_url }}) for papers and prep
 - Best Paper, MIUA 2024
 - Manager’s Choice Award, IBM (2016)
 - High Academic Performance, Univ. Pune (2015)
+
+</div>

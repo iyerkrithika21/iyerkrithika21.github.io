@@ -6,6 +6,8 @@ permalink: /talks/2026-05-11-ismrm-neonatal-mri
 venue: "ISMRM-ISMRT Annual Meeting & Exhibition 2026"
 date: 2026-05-11
 location: "Cape Town, South Africa"
+slides: /files/research/ismrm-2026-selected.pdf
+slides_label: Selected slides (PDF)
 ---
 
 Presenting author for the oral presentation in the “AI Methods Beyond Reconstruction” session, May 11, 2026, at 09:04 in Auditorium 1. Abstract: 303-01-005.

@@ -1,0 +1,7 @@
+{% assign work = include.work %}
+<div class="paper-links">
+  {% if work.paperurl %}<a href="{{ work.paperurl | relative_url }}">{{ work.paper_label | default: 'Paper' }}</a>{% endif %}
+  {% for resource in work.resources %}
+    <a href="{{ resource.url | relative_url }}">{{ resource.label | escape }}</a>
+  {% endfor %}
+</div>

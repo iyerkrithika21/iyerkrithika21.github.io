@@ -38,5 +38,6 @@
     {% if post.date %}<p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> {{ post.date | date: '%B %d, %Y' }}</p>{% endif %}
     {% if post.venue %}<p class="archive__item-excerpt" itemprop="description">{{post.type}}, {{ post.venue }},  {{post.location}}</p>{% endif %}
     {% if post.excerpt %}<div class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</div>{% endif %}
+    {% if post.slides %}<div class="paper-links"><a href="{{ post.slides | relative_url }}">{{ post.slides_label | default: 'Presentation slides (PDF)' | escape }}</a></div>{% endif %}
   </article>
 </div>

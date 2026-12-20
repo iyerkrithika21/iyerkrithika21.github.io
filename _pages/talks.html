@@ -6,15 +6,36 @@ author_profile: true
 ---
 
 {% if site.talkmap_link == true %}
-
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
-
+<p><a href="{{ '/talkmap.html' | relative_url }}">Talk map</a></p>
 {% endif %}
 
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
-{% endfor %}
+{% assign talks = site.talks | sort: "date" | reverse %}
+{% assign years = talks | group_by_exp: "talk", "talk.date | date: '%Y'" %}
+<nav class="archive-jumps" aria-label="Talks by year and posters">
+  {% for year in years %}<a href="#talks-{{ year.name }}">{{ year.name }}</a>{% endfor %}
+  <a href="#poster-presentations">Posters</a>
+</nav>
 
-<h2>Poster presentations</h2>
-
-{% include poster-list.html %}
+<div class="compact-archive talk-list">
+  {% for year in years %}
+    <h2 id="talks-{{ year.name }}">{{ year.name }}</h2>
+    {% for talk in year.items %}
+      <article class="archive__item">
+        <h3 class="archive__item-title"><a href="{{ talk.url | relative_url }}">{{ talk.title | escape }}</a></h3>
+        <p><strong>{{ talk.type | escape }}</strong> · <i>{{ talk.venue | escape }}</i></p>
+        <div class="archive-resources">
+          <span><time datetime="{{ talk.date | date_to_xmlschema }}">{{ talk.date | date: "%b %-d, %Y" }}</time> · {{ talk.location | escape }}</span>
+          {% if talk.slides %}<a href="{{ talk.slides | relative_url }}">{{ talk.slides_label | default: 'Slides (PDF)' | escape }}</a>{% endif %}
+          {% if talk.excerpt %}
+            <details>
+              <summary>Details</summary>
+              {{ talk.excerpt | markdownify }}
+            </details>
+          {% endif %}
+        </div>
+      </article>
+    {% endfor %}
+  {% endfor %}
+  <h2 id="poster-presentations">Poster presentations</h2>
+  {% include poster-list.html %}
+</div>

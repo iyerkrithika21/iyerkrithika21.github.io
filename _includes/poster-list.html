@@ -1,16 +1,14 @@
 <ul class="poster-list">
   {% for poster in site.data.posters %}
   <li>
-    <p><strong>{{ poster.venue | escape }}</strong><br>
-      {% if poster.url %}
-        {% assign poster_url = poster.url %}
-        {% unless poster_url contains '://' %}{% assign poster_url = poster_url | relative_url %}{% endunless %}
-        <a href="{{ poster_url }}">{{ poster.title | escape }}</a><br>
-      {% else %}
-        {{ poster.title | escape }}<br>
-      {% endif %}
-      {{ poster.details | escape }}
-    </p>
+    <strong>{{ poster.venue | escape }}</strong> ·
+    {% if poster.url %}
+      <a href="{{ poster.url | relative_url }}">{{ poster.title | escape }}</a>
+    {% else %}
+      {{ poster.title | escape }}
+    {% endif %}
+    {% if poster.details %} · {{ poster.details | escape }}{% endif %}
+    {% if poster.poster_pdf %} <a href="{{ poster.poster_pdf | relative_url }}">Poster (PDF)</a>{% endif %}
   </li>
   {% endfor %}
 </ul>

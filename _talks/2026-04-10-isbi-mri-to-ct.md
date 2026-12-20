@@ -6,6 +6,7 @@ permalink: /talks/2026-04-10-isbi-mri-to-ct
 venue: "IEEE International Symposium on Biomedical Imaging (ISBI 2026)"
 date: 2026-04-10
 location: "London, United Kingdom"
+slides: /files/research/1571226375_MRCT_ISBI2026.pdf
 ---
 
 Oral presentation in the “From MRI or CBCT to a Usable CT” session, April 10, 2026, at 17:10 in Room 16. Paper ID: 1571226375.

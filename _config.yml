@@ -147,6 +147,7 @@ include:
   - _pages
   - files
 exclude:
+  - _private
   - "files/Research Brief _ Postdocs 2026.pdf"
   - "*.sublime-project"
   - "*.sublime-workspace"

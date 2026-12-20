@@ -1,0 +1,60 @@
+- name: Eryn Perry
+  years: 2025–present
+  role: Ph.D. student
+  institution: Children’s Hospital Los Angeles and University of Southern California
+  project: Joint analysis of infant skull and cortical anatomy from MRI using ShapeWorks.
+  publications:
+    - title: ISMRM 2026 abstract on cortical and cranial morphometry in infants
+      url: https://echo.ismrm.org/program/ISMRM2026/at-a-glance/session/763
+
+- name: Athelia Paulli
+  years: 2025–present
+  role: Ph.D. student
+  institution: Children’s Hospital Los Angeles and University of Southern California
+  project: Joint analysis of infant skull and cortical anatomy from MRI using ShapeWorks.
+  publications:
+    - title: ISMRM 2026 abstract on cortical and cranial morphometry in infants
+      url: https://echo.ismrm.org/program/ISMRM2026/at-a-glance/session/763
+
+- name: Mokshagna Sai Teja Karanam
+  years: 2023–present
+  role: Ph.D. student
+  institution: University of Utah
+  project: Statistical shape modeling and craniofacial analysis with CranioRate, ADASSM, LEDA, MORPH-LER, and Mesh2SSM++.
+  publications:
+    - title: MORPH-LER
+      venue: MIDL 2025 · Proceedings of Machine Learning Research, vol. 301 (2026)
+      url: https://proceedings.mlr.press/v301/karanam26a.html
+    - title: ADASSM
+      venue: ShapeMI workshop at MICCAI 2023 · Springer, Lecture Notes in Computer Science, vol. 14350
+      url: https://doi.org/10.1007/978-3-031-46914-5_8
+  under_review:
+    - title: Mesh2SSM++
+      venue: IEEE Transactions on Medical Imaging (TMI)
+      url: /publication/2025-arxiv-mesh2ssmpp
+
+- name: Sanjana Vandanapu
+  years: 2025–December 2026
+  role: Research intern (computer science and bioengineering)
+  institution: Children’s National Hospital and University of Maryland
+  project: Analysis of craniosynostosis using CT scans.
+  next_position: Accenture (incoming, full time)
+
+- name: Petra Acha Tembei
+  years: 2025–December 2026
+  role: Bioinformatics and computational biology graduate
+  institution: University of Maryland, Baltimore County (UMBC)
+  project: Analysis of craniosynostosis using CT scans.
+  next_position: Research analyst at the Center for the Study of Services
+
+- name: Christina Hemsley
+  years: Summer 2026
+  role: Undergraduate research intern (neuroscience)
+  institution: William & Mary
+  project: Cognitive risk prediction using longitudinal MRI-derived brain volumes and demographic data.
+
+- name: K M Arefeen Sultan
+  years: 2024–2025
+  role: Ph.D. student
+  institution: University of Utah
+  project: Probabilistic multiple instance learning.

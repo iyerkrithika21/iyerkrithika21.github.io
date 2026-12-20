@@ -41,6 +41,7 @@ layout: default
       {% endunless %}
 
       <section class="page__content" itemprop="text">
+    {% if page.slides %}<div class="paper-links"><a href="{{ page.slides | relative_url }}">{{ page.slides_label | default: 'Presentation slides (PDF)' | escape }}</a></div>{% endif %}
         {{ content }}
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>

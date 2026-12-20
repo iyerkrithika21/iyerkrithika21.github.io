@@ -9,11 +9,11 @@ redirect_from:
 
 I am a Postdoctoral Research Fellow at the **Sheikh Zayed Institute for Pediatric Surgical Innovation at Children's National Hospital in Washington, D.C.** I work in the **Pediatric Accelerated Intelligence (PAI) Lab**, where I am advised by **Dr. Marius George Linguraru**.
 
-I earned my Ph.D. from the **Scientific Computing and Imaging Institute at the University of Utah**, under the mentorship of **Dr. Shireen Elhabian**. I hold a Bachelor of Engineering from **Maharashtra Institute of Technology, University of Pune**, and have industry experience as an Associate System Engineer at **IBM Global Business Services**.
+I study how machine learning can help us measure brain development in children with limited access to advanced imaging. My collaborators and I study [portable ultra-low-field MRI]({{ '/research/' | relative_url }}) to track infant brain growth and investigate whether early measurements can help identify developmental risks. I also work on MRI-to-CT synthesis and brain tumor analysis.
 
-As an undergraduate, I was drawn to signal and image processing because of how much a simple equation could explain. Today, I study how machine learning can help us measure brain development in children who have limited access to advanced imaging. I work on improving portable ultra-low-field MRI scans, measuring infant brain growth and studying whether those measurements can help identify early developmental risks. My research also includes MRI-to-CT synthesis and brain tumor analysis.
+A question that connects this work to my [doctoral research]({{ '/publication/2025-dissertation' | relative_url }}) is how much we can learn about anatomy from incomplete images. I developed methods for identifying corresponding points on anatomical surfaces, estimating uncertainty in those predictions, and analyzing the transformations that align scans. I also contributed to [ShapeWorks](https://sciinstitute.github.io/ShapeWorks/latest/about/team.html), an open-source platform for statistical shape modeling.
 
-During my Ph.D., I developed unsupervised methods for anatomical shape modeling from surfaces and images and contributed to ShapeWorks, an open-source platform for statistical shape modeling.
+I earned my Ph.D. in Computing at the **University of Utah**, where I worked with **Dr. Shireen Elhabian** at the Scientific Computing and Imaging Institute. My interest in signal and image processing began during my Bachelor of Engineering at Maharashtra Institute of Technology, University of Pune. Before graduate school, I worked as an Associate System Engineer at IBM Global Business Services.
 
 I helped organize the **LISA Challenge at MICCAI in 2025 and 2026**. [Visit the LISA 2026 challenge](https://www.synapse.org/Synapse:syn72118611/wiki/).
 
