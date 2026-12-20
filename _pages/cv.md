@@ -11,7 +11,7 @@ redirect_from:
 
 # Krithika Iyer
 
-**Contact:** k[lastname] [at] cnmc [dot] org<br>
+<strong id="contact">Contact</strong> {{ site.author.email | escape }}<br>
 **Google Scholar:** [link](https://scholar.google.com/citations?user=MN0NWL0AAAAJ&hl=en)<br>
 **GitHub:** [link](https://github.com/iyerkrithika21)
 
@@ -36,13 +36,19 @@ Statistical Shape Modeling; Probabilistic Modeling; Deep Learning; Medical Image
 - **Graduate Research Assistant, Materials Science, Univ. of Utah/Idaho National Labs (2019–2020)**  
   - Molecular dynamics and ML for alloy property analysis.
 
+## Research Projects
+
+**[Portable MRI for infant brain development](https://innovationdistrict.childrensnational.org/portable-mri-tools-track-infant-brain-growth-worldwide/) · Children’s National Hospital, 2026**
+
+I participate in a team led by Dr. Marius George Linguraru that builds on the UNITY project to measure infant brain growth from portable MRI scans. The work receives funding through King’s College London as part of a larger $3.8 million Gates Foundation grant.
+
 ## Publications and Talks
 
 See my [publications]({{ "/publications/" | relative_url }}) for papers and preprints, and [talks]({{ "/talks/" | relative_url }}) for presentations.
 
 ### Selected Presentations
 
-- **Invited keynote, ShapeMI at MICCAI 2026** — Strasbourg, France, September 27, 2026 (upcoming).
+- **Invited keynote, ShapeMI at MICCAI 2026** — [Learning Anatomical Variation Across Surfaces, Images, and Deformations]({{ "/talks/2026-09-27-shapemi-keynote" | relative_url }}), Strasbourg, France, September 27, 2026.
 - **Invited talk, Virginia Tech–Children’s National AI for Pediatric Health Symposium** — AI-enhanced portable pediatric MRI, jointly with Austin Tapp, Alexandria, Virginia, May 28, 2026. [Details]({{ "/talks/2026-05-28-vt-cnh-pediatric-ai" | relative_url }}).
 - **Oral presentation, ISMRM 2026** — AI-enhanced ultra-low-field MRI for neonatal neuroimaging, Cape Town, South Africa, May 11, 2026.
 - **Oral presentation, ISBI 2026** — MRI-to-CT synthesis with cranial suture segmentation, London, United Kingdom, April 10, 2026.
@@ -66,22 +72,27 @@ See my [publications]({{ "/publications/" | relative_url }}) for papers and prep
 
 ## Academic Service
 
-### Committees and Conference Service
+### Area Chair and Senior Program Committee
+
+- **Area Chair** — MIDL 2027, Clinical Translation and Validation
 
 - **Senior Program Committee Member:** AAAI 2027 AI Alignment Track.
+
+### Conference and Workshop Service
+
 - **Organizing Committee Member:** [AFRICAI 2026](https://africai.org/africai-2026/), MICCAI Special Interest Group on African Medical Imaging AI workshop.
 - **Session Chair:** ISBI (2026).
 
 ### Editorial Service
 
-- **Proceedings Editor:** LISA 2026 proceedings (not yet published).
+- **Co-editor** — [MICCAI 2026 Satellite Events. Fetal, Neonatal, and Pediatric Image Analysis](https://link.springer.com/book/9783032433213). PIPPI, PedAItrics and LISA 2026 proceedings, Part VII. Springer, Lecture Notes in Computer Science, vol. 17257. Forthcoming in May 2027.
 
 ### Conference Reviewing
 
 - MICCAI (2023–2026)
 - ISBI (2026)
-- IPMI (2025)
-- MIDL (2025)
+- IPMI (2025, 2027)
+- MIDL (2025–2026)
 - MIUA (2024)
 
 ### Journal Reviewing

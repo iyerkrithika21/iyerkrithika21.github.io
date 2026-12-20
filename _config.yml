@@ -28,7 +28,7 @@ author:
   location         : "Washington D.C"
   employer         : "Children's National Hospital"
   uri              : # URL
-  email            : "krithika[dot]iyer[at]utah.edu" 
+  email            : "k[lastname] [at] cnmc [dot] org"
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
@@ -147,6 +147,7 @@ include:
   - _pages
   - files
 exclude:
+  - "files/Research Brief _ Postdocs 2026.pdf"
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
